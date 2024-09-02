@@ -9,5 +9,5 @@ AKHQ ACL Mapper for Keycloak is meant to help transition from AKHQ version 0.24.
 <details>
 <summary><b>Answer</b></summary>
 
-The mapper was built using Node.js in Visual Studio Code.
+The mapper was built using Node.js in Visual Studio Code and Java 17x on Temurin OpenJDK (was AdoptOpenJDK) in Netbeans 20x using Maven 3.8.4.
 </details>
